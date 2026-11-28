@@ -100,7 +100,7 @@ export default function Home() {
           </div>
         </section>
       </Reveal>
-      
+
       {/* Live Telemetry Counter Strip */}
       <Reveal delay={0.1}>
         <section className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -122,22 +122,20 @@ export default function Home() {
         </section>
       </Reveal>
 
-      {/* 4-Row Alternating Tech Marquee */}
+{/* 4-Row Alternating Tech Marquee */}
       <Reveal delay={0.15}>
         <div className="relative mt-10 space-y-2.5 overflow-hidden border-y border-white/10 py-5 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
           {STACK_ROWS.map((row, rowIdx) => (
             <div
               key={rowIdx}
-              className={
-                rowIdx % 2 === 0
-                  ? "animate-marquee gap-2.5"
-                  : "animate-marquee-reverse gap-2.5"
-              }
+              className={`flex flex-nowrap w-max gap-2.5 ${
+                rowIdx % 2 === 0 ? "marquee-left" : "marquee-right"
+              }`}
             >
               {[...row, ...row, ...row, ...row].map((item, i) => (
                 <span
                   key={`${item}-${i}`}
-                  className="mx-1 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 font-mono text-xs text-zinc-300 transition hover:border-emerald-400/40 hover:text-emerald-200"
+                  className="mx-1 inline-flex shrink-0 items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 font-mono text-xs text-zinc-300 transition hover:border-emerald-400/40 hover:text-emerald-200"
                 >
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400/70" />
                   {item}
