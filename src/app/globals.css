@@ -83,6 +83,6 @@ html {
 /* Match 125% zoom proportion cleanly on desktop without breaking cursor or mobile */
 @media (min-width: 1280px) {
   html {
-    font-size: 120%;
+    font-size: 125%;
   }
 }
