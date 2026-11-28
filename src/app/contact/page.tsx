@@ -96,60 +96,59 @@ export default function ContactPage() {
 
         {/* Message Form */}
         <Reveal delay={0.1} className="md:col-span-7">
-          <form
-            onSubmit={handleSubmit}
-            className="rounded-xl border border-white/10 bg-[#11151C]/75 p-6 space-y-4"
-          >
-            <div>
-              <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-                Your Name
-              </label>
-              <input
-                type="text"
-                required
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                placeholder="Vidit Mishra"
-                className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
-              />
-            </div>
+          <SpotlightCard className="h-full p-6">
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <div>
+                <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+                  Your Name
+                </label>
+                <input
+                  type="text"
+                  required
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="Vidit Mishra"
+                  className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
+                />
+              </div>
 
-            <div>
-              <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-                Email
-              </label>
-              <input
-                type="email"
-                required
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="viditmishra13933@gmail.com"
-                className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
-              />
-            </div>
+              <div>
+                <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="viditmishra13933@gmail.com"
+                  className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
+                />
+              </div>
 
-            <div>
-              <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-                Message
-              </label>
-              <textarea
-                rows={4}
-                required
-                value={message}
-                onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tell me about the role, project, or idea..."
-                className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
-              />
-            </div>
+              <div>
+                <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+                  Message
+                </label>
+                <textarea
+                  rows={4}
+                  required
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
+                  placeholder="Tell me about the role, project, or idea..."
+                  className="w-full rounded-lg border border-white/10 bg-[#0B0D10] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-emerald-400/60 focus:outline-none"
+                />
+              </div>
 
-            <button
-              type="submit"
-              className="inline-flex items-center gap-2 rounded-lg bg-emerald-400 px-5 py-2.5 font-mono text-xs font-medium text-[#0B0D10] transition hover:bg-emerald-300 cursor-pointer"
-            >
-              <Send className="h-3.5 w-3.5" />
-              {sent ? "Draft Opened in Mail App" : "Send Message"}
-            </button>
-          </form>
+              <button
+                type="submit"
+                className="inline-flex items-center gap-2 rounded-lg bg-emerald-400 px-5 py-2.5 font-mono text-xs font-medium text-[#0B0D10] transition hover:bg-emerald-300 cursor-pointer"
+              >
+                <Send className="h-3.5 w-3.5" />
+                {sent ? "Draft Opened in Mail App" : "Send Message"}
+              </button>
+            </form>
+          </SpotlightCard>
         </Reveal>
       </div>
     </main>

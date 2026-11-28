@@ -1,7 +1,7 @@
 import { Download, Mail } from "lucide-react";
 import { FaGithub as Github, FaLinkedin as Linkedin } from "react-icons/fa";
 import { ACHIEVEMENTS, EXPERIENCE, PROFILE, PROJECTS } from "@/data/portfolio";
-import { Reveal } from "@/components/MotionPrimitives";
+import { Reveal, SpotlightCard } from "@/components/MotionPrimitives";
 
 export default function ResumePage() {
   return (
@@ -63,10 +63,7 @@ export default function ResumePage() {
           </h2>
           <div className="mt-5 space-y-6">
             {EXPERIENCE.map((exp) => (
-              <div
-                key={exp.org}
-                className="rounded-xl border border-white/10 bg-[#11151C]/60 p-5"
-              >
+              <SpotlightCard key={exp.org} className="p-5">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-base font-semibold text-white">
                     {exp.role} — <span className="text-emerald-300">{exp.org}</span>
@@ -83,7 +80,7 @@ export default function ResumePage() {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </SpotlightCard>
             ))}
           </div>
         </section>
@@ -97,10 +94,7 @@ export default function ResumePage() {
           </h2>
           <div className="mt-5 space-y-4">
             {PROJECTS.slice(0, 2).map((project) => (
-              <div
-                key={project.id}
-                className="rounded-xl border border-white/10 bg-[#11151C]/60 p-5"
-              >
+              <SpotlightCard key={project.id} className="p-5">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-base font-semibold text-white">
                     {project.title}
@@ -110,7 +104,7 @@ export default function ResumePage() {
                   </span>
                 </div>
                 <p className="mt-2 text-sm text-zinc-300">{project.description}</p>
-              </div>
+              </SpotlightCard>
             ))}
           </div>
         </section>
@@ -119,7 +113,7 @@ export default function ResumePage() {
       {/* Education & Achievements */}
       <Reveal delay={0.15}>
         <section className="mt-12 grid gap-6 md:grid-cols-2">
-          <div className="rounded-xl border border-white/10 bg-[#11151C]/60 p-5">
+          <SpotlightCard className="h-full p-5">
             <h2 className="font-mono text-xs uppercase tracking-widest text-emerald-400">
               Education
             </h2>
@@ -131,9 +125,9 @@ export default function ResumePage() {
               <span className="text-zinc-500">{PROFILE.education.period}</span>
               <span className="text-emerald-300">CGPA {PROFILE.education.cgpa}</span>
             </div>
-          </div>
+          </SpotlightCard>
 
-          <div className="rounded-xl border border-white/10 bg-[#11151C]/60 p-5">
+          <SpotlightCard className="h-full p-5">
             <h2 className="font-mono text-xs uppercase tracking-widest text-emerald-400">
               Publications &amp; Achievements
             </h2>
@@ -145,7 +139,7 @@ export default function ResumePage() {
                 </li>
               ))}
             </ul>
-          </div>
+          </SpotlightCard>
         </section>
       </Reveal>
     </main>
