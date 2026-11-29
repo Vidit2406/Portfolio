@@ -91,7 +91,7 @@ export const PROJECTS: Project[] = [
 export const EXPERIENCE: Experience[] = [
   {
     role: "AI Intern",
-    org: "VVDN Technologies",
+    org: "Verelios Technologies",
     location: "Gurugram, India",
     period: "Jan 2026 – May 2026",
     highlights: [

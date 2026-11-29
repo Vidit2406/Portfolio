@@ -28,7 +28,7 @@ export const ARTICLES: Article[] = [
         heading: "Why Raw PyTorch Models Stall at the Edge",
         paragraphs: [
           "Training a vision model in FP32 is forgiving, but deploying it on constrained hardware immediately exposes memory bandwidth and kernel overhead bottlenecks. Even lightweight backbones struggle when frame ingestion and inference share the same CPU budget.",
-          "At VVDN Technologies, the goal wasn't just making a single model faster—it was engineering a repeatable benchmarking pipeline across execution backends so we could quantify every millisecond saved against validation mAP.",
+          "At Verelios Technologies, the goal wasn't just making a single model faster—it was engineering a repeatable benchmarking pipeline across execution backends so we could quantify every millisecond saved against validation mAP.",
         ],
       },
       {
